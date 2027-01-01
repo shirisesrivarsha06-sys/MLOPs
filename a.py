@@ -1,3 +1,3 @@
-x=10
-y=30
-print(x+y)
+x = 100
+y = 50
+print("Addition:", x+y)
